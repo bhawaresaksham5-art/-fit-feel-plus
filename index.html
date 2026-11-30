@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fit & Feel Plus — a friendly space for movement, balanced meals and everyday wellbeing.">
+  <title>Fit & Feel Plus | Move • Eat • Live Better</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">✦</span><span>fit<span class="green">&feel</span><small>PLUS</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#workouts">Workouts</a><a href="#meals">Meals</a>
+    <a href="#tracker">Daily tracker</a><a href="#learn">Learn</a>
+  </nav>
+  <a class="nav-cta" href="#tracker">Start today <span>→</span></a>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY WELLNESS SPACE</div>
+    <h1>Small steps.<br><em>Stronger</em> everyday.</h1>
+    <p class="hero-text">Build healthy routines with enjoyable movement, balanced food and better rest. Your journey, your pace.</p>
+    <div class="hero-actions"><a class="btn primary" href="#workouts">Explore workouts <span>→</span></a><a class="text-link" href="#meals">Discover balanced meals</a></div>
+    <div class="hero-note"><span>✓</span> No pressure. No perfection. Just progress.</div>
+  </div>
+  <div class="hero-art">
+    <div class="sun"></div><div class="art-card card-back"></div>
+    <div class="art-card card-front">
+      <div class="art-top"><span>YOUR DAILY REMINDER</span><span>✦</span></div>
+      <div class="art-figure">☀️</div>
+      <h3>Move in a way<br>that feels good.</h3>
+      <p>Stretch • Walk • Play • Rest</p>
+      <div class="art-progress"><i></i></div>
+      <small>Every little bit counts</small>
+    </div>
+    <div class="float-tag tag-one">🌿 Feel good habits</div><div class="float-tag tag-two">💧 Stay hydrated</div>
+  </div>
+</section>
+
+<section class="ticker"><span>MOVE WITH JOY</span><b>✳</b><span>EAT WITH BALANCE</span><b>✳</b><span>REST & RECOVER</span><b>✳</b><span>GROW AT YOUR PACE</span></section>
+
+<section class="section intro">
+  <div><div class="eyebrow">A HEALTHIER EVERYDAY</div><h2>Wellness is more<br>than a workout.</h2></div>
+  <p>Fit & Feel Plus brings simple wellness tools together in one friendly place. Explore activities, find meal inspiration and check in with your daily habits.</p>
+</section>
+
+<section class="section" id="workouts">
+  <div class="section-heading"><div><div class="eyebrow">FIND YOUR FLOW</div><h2>Movement for <em>every mood.</em></h2></div><p>Choose an activity you enjoy. Start gently, take breaks and listen to your body.</p></div>
+  <div class="filter-row" id="workoutFilters">
+    <button class="filter active" data-filter="all">All activities</button><button class="filter" data-filter="calm">Calm & stretch</button><button class="filter" data-filter="energy">Get moving</button><button class="filter" data-filter="strength">Build strength</button>
+  </div>
+  <div class="card-grid" id="workoutGrid">
+    <article class="activity-card mint" data-category="energy"><div class="card-icon">🚶</div><span class="card-label">EASY START</span><h3>Brisk walking</h3><p>A simple way to enjoy fresh air and add movement to your day.</p><button class="details-btn" data-title="Brisk walking" data-detail="Walk at a comfortable pace. Keep your shoulders relaxed, wear comfortable footwear and slow down whenever you need.">View tips <span>↗</span></button></article>
+    <article class="activity-card peach" data-category="calm"><div class="card-icon">🧘</div><span class="card-label">SLOW DOWN</span><h3>Yoga & stretching</h3><p>Gentle movements to practise flexibility, balance and calm.</p><button class="details-btn" data-title="Yoga & stretching" data-detail="Try gentle neck, shoulder and leg stretches. Move slowly, breathe naturally and never force a stretch or push through pain.">View tips <span>↗</span></button></article>
+    <article class="activity-card lilac" data-category="strength"><div class="card-icon">💪</div><span class="card-label">BODYWEIGHT</span><h3>Strength basics</h3><p>Learn simple movements with control and comfortable form.</p><button class="details-btn" data-title="Strength basics" data-detail="Begin with supported squats, wall push-ups and glute bridges. Focus on smooth technique, take rest breaks and ask a qualified coach to check your form.">View tips <span>↗</span></button></article>
+    <article class="activity-card butter" data-category="energy"><div class="card-icon">💃</div><span class="card-label">HAVE FUN</span><h3>Dance break</h3><p>Put on a favourite song and move in a way that feels fun.</p><button class="details-btn" data-title="Dance break" data-detail="Choose music you enjoy, clear a safe space and move at your own pace. Take a water break when needed.">View tips <span>↗</span></button></article>
+    <article class="activity-card sky" data-category="strength"><div class="card-icon">🤸</div><span class="card-label">SKILL BUILDING</span><h3>Calisthenics basics</h3><p>Explore balance and body-control skills with safe progressions.</p><button class="details-btn" data-title="Calisthenics basics" data-detail="Start with easy balance practice and supported movements. Use a clear, stable space and get guidance before trying advanced skills.">View tips <span>↗</span></button></article>
+    <article class="activity-card rose" data-category="calm"><div class="card-icon">🌬️</div><span class="card-label">RESET</span><h3>Breathing break</h3><p>Pause, relax your shoulders and take a few comfortable breaths.</p><button class="details-btn" data-title="Breathing break" data-detail="Sit comfortably. Breathe in gently and breathe out slowly without holding your breath. Stop if you feel dizzy or uncomfortable.">View tips <span>↗</span></button></article>
+  </div>
+</section>
+
+<section class="meal-section" id="meals">
+  <div class="section meal-inner">
+    <div class="section-heading"><div><div class="eyebrow">GOOD FOOD, GOOD ENERGY</div><h2>Everyday Indian<br><em>meal inspiration.</em></h2></div><p>Enjoy variety, colour and balance. These are ideas—not strict meal rules.</p></div>
+    <div class="meal-grid">
+      <article class="meal-card"><div class="meal-emoji">🥣</div><div><span class="meal-time">BREAKFAST</span><h3>Poha + curd</h3><p>Flattened rice with peas, peanuts, lemon and a side of curd.</p><div class="meal-tags"><span>Grains</span><span>Protein source</span><span>Fruit/veg</span></div></div></article>
+      <article class="meal-card"><div class="meal-emoji">🍛</div><div><span class="meal-time">LUNCH</span><h3>Dal, rice & sabzi</h3><p>A familiar combination with lentils, rice, seasonal vegetables and curd.</p><div class="meal-tags"><span>Fibre</span><span>Variety</span><span>Plant protein</span></div></div></article>
+      <article class="meal-card"><div class="meal-emoji">🥞</div><div><span class="meal-time">SNACK</span><h3>Besan chilla</h3><p>Soft savoury pancakes with vegetables, served with chutney.</p><div class="meal-tags"><span>Protein source</span><span>Vegetables</span></div></div></article>
+      <article class="meal-card"><div class="meal-emoji">🥘</div><div><span class="meal-time">DINNER</span><h3>Roti + paneer bhurji</h3><p>Roti with paneer and vegetables, or swap in tofu or dal.</p><div class="meal-tags"><span>Protein source</span><span>Grains</span><span>Vegetables</span></div></div></article>
+    </div>
+    <p class="meal-footnote">Nutrition needs differ from person to person. Eat regular, satisfying meals and ask a qualified health professional for personal dietary advice.</p>
+  </div>
+</section>
+
+<section class="section tracker-section" id="tracker">
+  <div class="section-heading"><div><div class="eyebrow">A LITTLE CHECK-IN</div><h2>Your daily <em>wellness.</em></h2></div><p>Track simple habits to notice how your day is going. Your entries stay in this browser.</p></div>
+  <div class="tracker-grid">
+    <div class="tracker-card main-tracker">
+      <div class="tracker-title"><div><span class="card-label">TODAY'S CHECK-IN</span><h3>What did you do today?</h3></div><span class="tracker-icon">✍️</span></div>
+      <form id="habitForm"><label for="habit">Choose a feel-good habit</label><select id="habit"><option>Went for a walk</option><option>Played a sport</option><option>Did yoga or stretching</option><option>Danced or moved for fun</option><option>Took a relaxing break</option><option>Ate a balanced meal</option></select><button class="btn primary full" type="submit">Add to my day +</button></form>
+      <div class="entries-title">Your recent check-ins <span id="entryCount">0</span></div><ul id="entryList" class="entry-list"><li class="empty">Your check-ins will appear here.</li></ul>
+    </div>
+    <div class="tracker-card water-card"><div class="tracker-title"><div><span class="card-label">HYDRATION</span><h3>Water check</h3></div><span class="tracker-icon">💧</span></div><p>Keep water nearby and drink regularly throughout the day.</p><div class="water-count"><strong id="waterCount">0</strong><span>glasses logged</span></div><div class="water-actions"><button id="waterMinus" aria-label="Remove glass">−</button><button id="waterPlus">+ Add a glass</button></div></div>
+    <div class="tracker-card rest-card"><div class="tracker-title"><div><span class="card-label">REST & RESET</span><h3>How are you feeling?</h3></div><span class="tracker-icon">🌙</span></div><p>A quick mood check-in can help you notice what you need.</p><div class="mood-row" id="moods"><button data-mood="Great">😊<small>Great</small></button><button data-mood="Okay">🙂<small>Okay</small></button><button data-mood="Tired">😴<small>Tired</small></button><button data-mood="Stressed">😌<small>Need a pause</small></button></div><div id="moodMessage" class="mood-message">Your feelings are valid. Take the day one step at a time.</div></div>
+  </div>
+  <button class="reset-link" id="resetData">Reset this browser's demo data</button>
+</section>
+
+<section class="learn-section" id="learn"><div class="section learn-inner">
+  <div class="section-heading"><div><div class="eyebrow">KNOW A LITTLE MORE</div><h2>Learn. Grow. <em>Feel good.</em></h2></div><p>Simple reminders for building healthy routines that can last.</p></div>
+  <div class="learn-grid">
+    <article><span>01 / MOVEMENT</span><div class="learn-icon">🌱</div><h3>Start where you are</h3><p>Choose activities you enjoy. Rest days and gentle days are part of a healthy routine.</p></article>
+    <article><span>02 / NUTRITION</span><div class="learn-icon">🥗</div><h3>Make room for variety</h3><p>Different foods offer different nutrients. Regular, balanced meals help support everyday energy.</p></article>
+    <article><span>03 / RECOVERY</span><div class="learn-icon">🌙</div><h3>Rest is productive</h3><p>Sleep, relaxing activities and breaks help your body and mind recover.</p></article>
+  </div>
+</div></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>fit<span class="green">&feel</span><small>PLUS</small></span></a><p>Move • Eat • Live Better</p><small>Friendly wellness education—not medical advice. For personal health concerns, speak with a qualified professional.</small><div>© <span id="year"></span> Fit & Feel Plus</div></footer>
+
+<dialog id="detailsDialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><span class="eyebrow">A FEW FRIENDLY TIPS</span><h3 id="dialogTitle"></h3><p id="dialogText"></p><button class="btn primary" id="dialogOkay">Got it</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
